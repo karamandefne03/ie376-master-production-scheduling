@@ -60,18 +60,6 @@ The planning horizon covers weeks 1–13, with week 1 production already fixed b
 
 ---
 
-## Project Structure
-ie376-master-production-scheduling/
-├── README.md
-├── report/
-│   └── TerraTaste_Delights_Report.pdf
-├── data/
-│   └── actual-final-forecasted-demand.xlsx
-└── docs/
-    └── TerraTaste_Delights_Case.pdf
-
----
-
 ## Files
 - `TerraTaste_Delights_Case.pdf` : case description and project requirements
 - `actual-final-forecasted-demand.xlsx` : demand forecast and planning data
